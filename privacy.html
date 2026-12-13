@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — DataMakers Editorial Studio | DATAMAKERS MARKETING LTDA</title>
+  <meta name="description" content="Official Privacy Policy for DataMakers Editorial Studio operated by DATAMAKERS MARKETING LTDA, including YouTube API Services disclosures, 30-day data retention, and deletion controls." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">DM</span>
+        <span>
+          DataMakers Editorial Studio
+          <span class="brand-sub">DATAMAKERS MARKETING LTDA</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="index.html">Overview</a>
+        <a href="index.html#compliance">API Governance</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:data.maker.ofc@gmail.com" class="nav-pill">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="legal-hero">
+    <div class="container">
+      <a class="yt-badge" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+        <span class="yt-play-icon" aria-hidden="true">
+          <svg width="9" height="10" viewBox="0 0 9 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.5 1.2L8 5L1.5 8.8V1.2Z" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span>Developed with YouTube</span>
+      </a>
+      <h1>Privacy Policy</h1>
+      <p>DataMakers Editorial Studio &middot; Effective Date: December 13, 2026 &middot; Last Updated: December 13, 2026</p>
+    </div>
+  </section>
+
+  <main class="legal-wrap">
+    <div class="container">
+      <article class="legal-card">
+        <div class="legal-callout">
+          <strong>YouTube API Services &amp; Google Privacy Disclosures:</strong>
+          DataMakers Editorial Studio uses <strong>YouTube API Services</strong> exclusively to retrieve publicly available metadata.
+          By using this application, users agree to be bound by the
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer"><strong>YouTube Terms of Service (https://www.youtube.com/t/terms)</strong></a>.
+          Please also review the
+          <a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer"><strong>Google Privacy Policy (http://www.google.com/policies/privacy)</strong></a>.
+        </div>
+
+        <div class="legal-meta">
+          <div><strong>Data Controller / Operator:</strong> DATAMAKERS MARKETING LTDA</div>
+          <div><strong>Tax ID (CNPJ):</strong> 50.674.156/0001-26 (JUCESP-SP, Brazil)</div>
+          <div><strong>Registered Address:</strong> Rua Expedicionario Almiro Bernardes, 508, Vila Maria, Botucatu, SP, 18611-361, Brazil</div>
+          <div><strong>Privacy &amp; Deletion Contact:</strong> <a href="mailto:data.maker.ofc@gmail.com">data.maker.ofc@gmail.com</a></div>
+        </div>
+
+        <h2>1. Scope &amp; Application Overview</h2>
+        <p>
+          <strong>DataMakers Editorial Studio</strong> is an internal, local-first editorial research and analytics software tool operated
+          exclusively by <strong>DATAMAKERS MARKETING LTDA</strong>. The software is not publicly hosted, not distributed to third parties,
+          and does not offer public user accounts or subscriptions.
+        </p>
+
+        <h2>2. Information Accessed via YouTube API Services</h2>
+        <p>
+          DataMakers Editorial Studio performs strictly read-only queries against publicly available YouTube metadata using an API Key via three official endpoints:
+        </p>
+        <ul>
+          <li><span class="code-chip">youtube.search.list</span> — public video search results matching editorial research topics.</li>
+          <li><span class="code-chip">youtube.videos.list</span> — public video titles, publication timestamps, durations, and public engagement counters (views, likes, comments).</li>
+          <li><span class="code-chip">youtube.channels.list</span> — public channel names and public channel statistics.</li>
+        </ul>
+        <p>
+          <strong>No Private User Data or OAuth 2.0:</strong> The application does <strong>not</strong> request Google OAuth 2.0 user sign-in,
+          does <strong>not</strong> access private YouTube account data, does <strong>not</strong> collect personal data from external website visitors,
+          and does <strong>not</strong> place tracking cookies or third-party advertising pixels.
+        </p>
+
+        <h2>3. How Data Is Used</h2>
+        <p>
+          Retrieved public metadata is used solely internally by DATAMAKERS MARKETING LTDA for editorial research, topic demand assessment,
+          and pre-production title originality verification. All displayed YouTube videos include direct links back to their official YouTube watch pages
+          and proper YouTube attribution. Independent internal analytical scores are explicitly labeled as derived metrics separate from raw YouTube API data.
+        </p>
+
+        <h2>4. Data Storage, 30-Day Retention &amp; Deletion Policies</h2>
+        <ul>
+          <li><strong>30-Day Retention &amp; Refresh Policy (Developer Policies Section III.E.4):</strong> Unauthorized metadata obtained via YouTube Data API v3 (such as video titles, descriptions, and channel names) is cached strictly locally and automatically refreshed or permanently deleted within <strong>30 calendar days</strong>.</li>
+          <li><strong>Immediate On-Demand Deletion:</strong> Operators can immediately delete all stored YouTube API records at any time through the built-in <em>Purge All (API)</em> control (<span class="code-chip">POST /api/quota/purge-api-data?mode=all_now</span>), which wipes API records across SQLite, Bronze cache files, DuckDB, Parquet, and Stage 6 tables.</li>
+          <li><strong>Derived Metrics &amp; Statistical Retention (Section III.L):</strong> Only where explicitly authorized by Google under YouTube API Services Developer Policies Section III.L may clearly labeled independent derived metrics and public numeric statistics be retained for the permitted period, while non-statistical text metadata remains strictly governed by the 30-day deletion rule.</li>
+        </ul>
+
+        <h2>5. Data Sharing &amp; Security</h2>
+        <p>
+          DATAMAKERS MARKETING LTDA does <strong>not</strong> sell, rent, share, or transfer YouTube API data to any third party.
+          All application data remains strictly within our local operator environment bound to <span class="code-chip">127.0.0.1</span>.
+          API keys are stored exclusively in protected local environment variables excluded from version control, databases, logs, and exports.
+        </p>
+
+        <h2>6. Revoking Access &amp; Deletion Requests</h2>
+        <p>
+          Because DataMakers Editorial Studio does not use Google OAuth 2.0, no external user Google accounts are connected to the application.
+          Should Google OAuth 2.0 ever be introduced in a future version, users would be able to revoke access at any time via the
+          <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings page (https://security.google.com/settings/security/permissions)</a>.
+          Any privacy inquiry or data deletion request may be sent directly to <a href="mailto:data.maker.ofc@gmail.com">data.maker.ofc@gmail.com</a> and will be processed promptly.
+        </p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy to reflect operational or regulatory changes, including updates to the YouTube API Services Developer Policies.
+          The effective date at the top of this page always indicates the latest revision.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 DATAMAKERS MARKETING LTDA (CNPJ 50.674.156/0001-26) &middot; Botucatu, SP, Brazil</span>
+        <span>
+          <a href="index.html" style="color: #cbd5e1;">Home</a> &middot;
+          <a href="terms.html" style="color: #cbd5e1;">Terms of Service</a> &middot;
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1;">YouTube Terms</a> &middot;
+          <a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1;">Google Privacy</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

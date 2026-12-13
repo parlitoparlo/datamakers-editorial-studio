@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DataMakers Editorial Studio — Internal Video Research &amp; Analytics | DATAMAKERS MARKETING LTDA</title>
+  <meta name="description" content="DataMakers Editorial Studio is an internal editorial research and competitive intelligence platform operated by DATAMAKERS MARKETING LTDA using read-only public YouTube Data API v3 metadata." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">DM</span>
+        <span>
+          DataMakers Editorial Studio
+          <span class="brand-sub">DATAMAKERS MARKETING LTDA</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Overview</a>
+        <a href="#compliance">API Governance</a>
+        <a href="#company">Company</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:data.maker.ofc@gmail.com" class="nav-pill">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-top-row">
+        <a class="yt-badge" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Developed with YouTube">
+          <span class="yt-play-icon" aria-hidden="true">
+            <svg width="9" height="10" viewBox="0 0 9 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.5 1.2L8 5L1.5 8.8V1.2Z" fill="#FFFFFF"/>
+            </svg>
+          </span>
+          <span>Developed with YouTube</span>
+        </a>
+        <span class="eyebrow-pill">Internal Company Analytics Tool &middot; Read-Only Public Metadata</span>
+      </div>
+
+      <h1>Data-Driven Editorial Research &amp; Competitive Intelligence for Original Video Production</h1>
+      <p class="hero-lead">
+        <strong>DataMakers Editorial Studio</strong> is a proprietary, local-first internal analytics platform operated by
+        <strong>DATAMAKERS MARKETING LTDA</strong>. It helps our editorial team evaluate public topic demand, verify title originality,
+        and plan differentiated video concepts using strictly read-only metadata from the YouTube Data API v3.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="privacy.html">Read Privacy Policy &rarr;</a>
+        <a class="btn btn-ghost" href="terms.html">Terms of Service</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service &#8599;</a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value">3 Endpoints</div>
+          <div class="kpi-label">Read-only: search.list, videos.list &amp; channels.list</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">24h Cache</div>
+          <div class="kpi-label">Deduplicated local SQLite TTL cache</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">50-ID Batch</div>
+          <div class="kpi-label">Maximum batching on metadata enrichment</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">30-Day Purge</div>
+          <div class="kpi-label">Automated retention &amp; immediate deletion</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Platform Capabilities</div>
+        <h2>Built for Editorial Planning &amp; API Efficiency</h2>
+        <p>Used exclusively by internal staff at DATAMAKERS MARKETING LTDA to support research prior to content production — not distributed or sold to external users.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">01</div>
+          <h3>Topic Demand Evaluation</h3>
+          <p>Measures recent public audience interest across editorial themes using deduplicated queries and clearly labeled independent internal scoring metrics.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">02</div>
+          <h3>Title Originality &amp; Collision Checks</h3>
+          <p>Compares proposed editorial angles against publicly available video titles so our production team avoids title duplication and creates distinct narratives.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">03</div>
+          <h3>Strict Quota &amp; Retention Governance</h3>
+          <p>Enforces atomic per-bucket daily quota circuit breakers, exponential backoff, 30-day automated metadata purge, and one-click full API data deletion.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compliance" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">YouTube API Services Compliance</div>
+        <h2>Technical &amp; Policy Governance Summary</h2>
+        <p>DataMakers Editorial Studio is architected from the ground up to comply with the YouTube API Services Terms of Service and Developer Policies.</p>
+      </div>
+
+      <div class="compliance-box">
+        <table class="compliance-table">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Compliance Control</th>
+              <th style="width: 54%;">Implementation Details</th>
+              <th style="width: 18%;">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>API Endpoints Used</strong></td>
+              <td>Strictly read-only public endpoints: <span class="code-chip">youtube.search.list</span>, <span class="code-chip">youtube.videos.list</span>, and <span class="code-chip">youtube.channels.list</span>. <span class="code-chip">videos.insert</span> is not used.</td>
+              <td><span class="status-tag">Read-Only</span></td>
+            </tr>
+            <tr>
+              <td><strong>User Authentication &amp; Private Data</strong></td>
+              <td>No Google OAuth 2.0 user sign-in. Accesses public metadata exclusively via protected local API Key. Zero private user data collected or stored.</td>
+              <td><span class="status-tag">No OAuth / Public</span></td>
+            </tr>
+            <tr>
+              <td><strong>Data Retention &amp; Deletion (III.E.4)</strong></td>
+              <td>Automated 30-day refresh/purge routine for unauthorized API metadata plus an on-demand <em>Purge All (API)</em> deletion control across all local stores.</td>
+              <td><span class="status-tag">30-Day Enforced</span></td>
+            </tr>
+            <tr>
+              <td><strong>Derived Metrics Transparency (III.L)</strong></td>
+              <td>Internal editorial scores are clearly labeled as independent derived metrics, separated from raw YouTube API statistics, with direct links to YouTube watch pages.</td>
+              <td><span class="status-tag">Clearly Labeled</span></td>
+            </tr>
+            <tr>
+              <td><strong>Access Scope &amp; Security</strong></td>
+              <td>Internal company tool bound strictly to <span class="code-chip">127.0.0.1</span> (not publicly exposed). API credentials stored solely in local environment configuration.</td>
+              <td><span class="status-tag">Internal Only</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="company" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Corporate Information</div>
+        <h2>Operated by DATAMAKERS MARKETING LTDA</h2>
+        <p>Registered Brazilian digital content and marketing company dedicated to original educational, historical, and documentary media production.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Legal Entity &amp; Registration</h3>
+          <p>
+            <strong>Legal Name:</strong> DATAMAKERS MARKETING LTDA<br />
+            <strong>Tax ID (CNPJ):</strong> 50.674.156/0001-26<br />
+            <strong>Registry:</strong> JUCESP (São Paulo Commercial Registry) &middot; NIRE 35270245447<br />
+            <strong>Registered Address:</strong> Rua Expedicionario Almiro Bernardes, 508, Vila Maria, Botucatu, SP, 18611-361, Brazil
+          </p>
+        </div>
+        <div class="card">
+          <h3>Compliance &amp; Privacy Contact</h3>
+          <p>
+            <strong>Managing Director:</strong> Paulo Henrique Alegre de Souza<br />
+            <strong>Official Contact Email:</strong> <a href="mailto:data.maker.ofc@gmail.com">data.maker.ofc@gmail.com</a><br />
+            <strong>Legal Documents:</strong> <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a><br />
+            <strong>YouTube Policies:</strong> <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> &middot; <a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">DataMakers Editorial Studio</p>
+          <p style="margin: 0 0 12px 0; color: #94a3b8;">
+            Internal editorial research and analytics software operated by DATAMAKERS MARKETING LTDA (CNPJ 50.674.156/0001-26), Botucatu, SP, Brazil.
+          </p>
+          <a class="yt-badge yt-badge-dark" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+            <span class="yt-play-icon" aria-hidden="true">
+              <svg width="9" height="10" viewBox="0 0 9 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1.5 1.2L8 5L1.5 8.8V1.2Z" fill="#FFFFFF"/>
+              </svg>
+            </span>
+            <span>Developed with YouTube</span>
+          </a>
+        </div>
+        <div>
+          <p class="footer-title">Legal &amp; Policies</p>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service &#8599;</a></li>
+            <li><a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy &#8599;</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Contact</p>
+          <ul class="footer-links">
+            <li><a href="mailto:data.maker.ofc@gmail.com">data.maker.ofc@gmail.com</a></li>
+            <li>Rua Expedicionario Almiro Bernardes, 508</li>
+            <li>Vila Maria, Botucatu - SP, 18611-361, Brazil</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 DATAMAKERS MARKETING LTDA. All rights reserved.</span>
+        <span>DataMakers Editorial Studio is an independent internal application and is not affiliated with or endorsed by YouTube or Google LLC.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
